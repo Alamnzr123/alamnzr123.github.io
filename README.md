@@ -1,6 +1,6 @@
 # alamnzr123.github.io
 
-Personal site of **Rahmad Alamsyah Nazaruddin**, Odoo Developer (Odoo 19 Enterprise) and Full-Stack Developer.
+Personal site of **Rahmad Alamsyah Nazaruddin**, Software Developer and IT Project Lead, founder of DIGASS (Medan, Indonesia).
 
 Live: https://alamnzr123.github.io/
 
